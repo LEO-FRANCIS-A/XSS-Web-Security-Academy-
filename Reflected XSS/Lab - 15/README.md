@@ -504,8 +504,6 @@ csrf=CAPTURED_TOKEN
 
 The application receives the victim's valid CSRF token and processes the email-change request.
 
-![Account form showing the email-change request and hidden CSRF input](./screenshots/08-successful-email-change-redirect-response.png)
-
 ## 11. Final Attack Flow
 
 The complete attack can be represented as follows:
