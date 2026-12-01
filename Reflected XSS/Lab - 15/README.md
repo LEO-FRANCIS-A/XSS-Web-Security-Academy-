@@ -1,4 +1,4 @@
-# Lab 15: Reflected XSS Protected by Very Strict CSP, with Dangling Markup Attack
+<img width="1072" height="161" alt="08-successful-email-change-redirect-response" src="https://github.com/user-attachments/assets/8c3240c1-dabd-4087-b550-41cc5954336d" /># Lab 15: Reflected XSS Protected by Very Strict CSP, with Dangling Markup Attack
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Practitioner-orange?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Solved-brightgreen?style=flat-square)
@@ -243,7 +243,7 @@ Consequently, the policy did not explicitly prevent the existing form from submi
 
 This provided an opportunity to exploit the form's native HTML behaviour without executing JavaScript on the target application.
 
-![HTTP response headers showing the Content Security Policy](./screenshots/Screenshot_01-Dec_00-45-09_25901(1).png)
+![HTTP response headers showing the Content Security Policy](./screenshots/08-successful-email-change-redirect-response.png)
 
 ## 7. Constructing the HTML Injection — Form Hijacking
 
