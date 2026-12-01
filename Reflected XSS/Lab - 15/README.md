@@ -304,7 +304,7 @@ Instead, it uses native HTML form-submission behaviour.
 
 The browser handles the form submission itself, and the missing `form-action` directive means the CSP does not explicitly restrict the external form destination.
 
-![Injected button and overridden form attributes in the account form](./screenshots/01-exploit-server-stage-1-payload.png.png)
+![Injected button and overridden form attributes in the account form](./screenshots/01-exploit-server-stage-1-payload.png)
 
 ![Injected button rendered inside the account email form](./screenshots/03-injected-click-me-button-in-email-form.png)
 
