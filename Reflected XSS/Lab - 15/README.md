@@ -1,4 +1,4 @@
-<img width="1072" height="161" alt="08-successful-email-change-redirect-response" src="https://github.com/user-attachments/assets/8c3240c1-dabd-4087-b550-41cc5954336d" /># Lab 15: Reflected XSS Protected by Very Strict CSP, with Dangling Markup Attack
+# Lab 15: Reflected XSS Protected by Very Strict CSP, with Dangling Markup Attack
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Practitioner-orange?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Solved-brightgreen?style=flat-square)
