@@ -73,7 +73,7 @@ email=USER_INPUT&csrf=CSRF_TOKEN
 
 This established that the CSRF token would be an important part of the eventual attack.
 
-![Original email-change form and its hidden CSRF field](./screenshots/Screenshot_01-Dec_00-52-49_20733(1).png)
+![Original email-change form and its hidden CSRF field](./screenshots/07-csrf-token-in-hidden-form-input.png)
 
 ## 3. Initial Approach — Bypassing Client-Side Email Validation
 
@@ -167,9 +167,9 @@ Therefore, the POST-based reflection was not the injection point I needed.
 
 **Conclusion:** The characters were HTML-encoded in the account information, and the submitted email was not reflected into the email input attribute. I needed to investigate another reflection point.
 
-![Account page showing the reflected email and form in DevTools](./screenshots/Screenshot_01-Dec_10-14-41_18338(1).png)
+![Account page showing the reflected email and form in DevTools](./screenshots/06-account-page-with-injected-form-markup.png)
 
-![HTML source showing the reflected email and hidden CSRF field](./screenshots/Screenshot_01-Dec_10-15-09_330(1).png)
+![HTML source showing the reflected email and hidden CSRF field](./screenshots/05-reflected-injected-input-in-account-response.png)
 
 ## 5. Discovering the Vulnerable GET Parameter
 
@@ -304,9 +304,9 @@ Instead, it uses native HTML form-submission behaviour.
 
 The browser handles the form submission itself, and the missing `form-action` directive means the CSP does not explicitly restrict the external form destination.
 
-![Injected button and overridden form attributes in the account form](./screenshots/Screenshot_01-Dec_10-50-30_16669(1).png)
+![Injected button and overridden form attributes in the account form](./screenshots/01-exploit-server-stage-1-payload.png.png)
 
-![Injected button rendered inside the account email form](./screenshots/Screenshot_01-Dec_10-42-33_16884(1).png)
+![Injected button rendered inside the account email form](./screenshots/03-injected-click-me-button-in-email-form.png)
 
 ## 8. Stage One — Exfiltrating the CSRF Token
 
@@ -347,7 +347,7 @@ The browser navigated to my exploit server, and I observed the `csrf` parameter 
 
 This confirmed that the first stage of the attack was working.
 
-![Exploit server URL containing the captured CSRF parameter](./screenshots/Screenshot_01-Dec_10-42-22_22338(1).png)
+![Exploit server URL containing the captured CSRF parameter](./screenshots/04-exploit-server-captured-csrf-token.png)
 
 ## 9. Stage Two — Building the Automated Exploit
 
@@ -416,7 +416,7 @@ if (csrf) {
 </body>
 ```
 
-![Complete JavaScript payload stored in the exploit server's Body field](./screenshots/Screenshot_01-Dec_10-49-49_8093(1).png)
+![Complete JavaScript payload stored in the exploit server's Body field](./screenshots/02-exploit-server-stage-2-csrf-submission.png)
 
 ## 10. Understanding the Conditional Logic
 
@@ -504,7 +504,7 @@ csrf=CAPTURED_TOKEN
 
 The application receives the victim's valid CSRF token and processes the email-change request.
 
-![Account form showing the email-change request and hidden CSRF input](./screenshots/Screenshot_01-Dec_10-15-09_330(1).png)
+![Account form showing the email-change request and hidden CSRF input](./screenshots/08-successful-email-change-redirect-response.png)
 
 ## 11. Final Attack Flow
 
