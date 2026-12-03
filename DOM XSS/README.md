@@ -1,14 +1,49 @@
-# DOM-Based Cross-Site Scripting (DOM XSS)
+<div align="center">
 
-## 1. What is DOM-Based XSS?
+# 🌐 DOM-Based Cross-Site Scripting (DOM XSS)
+
+### Understanding Client-Side Injection, Sources, Sinks & JavaScript Execution
+
+![Focus](https://img.shields.io/badge/Focus-Web%20Application%20Security-blue?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Platform-PortSwigger-orange?style=for-the-badge)
+![Approach](https://img.shields.io/badge/Approach-Hands--On-brightgreen?style=for-the-badge)
+![Labs](https://img.shields.io/badge/Labs-8%20Completed-success?style=for-the-badge)
+
+**Explore how unsafe client-side JavaScript can introduce Cross-Site Scripting vulnerabilities.**
+
+[📚 DOM-Based Vulnerabilities](https://portswigger.net/web-security/dom-based) • [🔬 DOM-Based XSS](https://portswigger.net/web-security/cross-site-scripting/dom-based) • [🛡️ Web Security Academy](https://portswigger.net/web-security)
+
+</div>
+
+---
+
+## 👋 Welcome!
+
+Welcome to the DOM-Based Cross-Site Scripting section of my Web Security Academy learning repository.
+
+This section documents my practical exploration of DOM XSS vulnerabilities through PortSwigger Web Security Academy.
+
+The focus is on understanding how client-side JavaScript processes attacker-controlled data, how vulnerable sources and sinks interact, and how improper DOM manipulation can lead to JavaScript execution in a user's browser.
+
+Rather than simply collecting payloads, the objective is to understand the underlying JavaScript behavior, identify vulnerable data flows, investigate execution contexts, and understand why each vulnerability works.
+
+**Progress: 8 / 8 Labs Completed** 🟢
+
+---
+
+## 🧠 1. What Is DOM-Based XSS?
 
 DOM-based Cross-Site Scripting (DOM XSS) is a type of XSS vulnerability that occurs when a website's client-side JavaScript takes data from an untrusted source and passes it to a sink that handles the data unsafely.
 
-In simple terms, imagine a website that reads information from a URL and uses JavaScript to display that information on the webpage. If the application doesn't handle this input properly, an attacker may be able to inject malicious HTML or JavaScript that executes in another user's browser.
+In simple terms, imagine a website that reads information from a URL and uses JavaScript to display that information on the webpage.
+
+If the application doesn't handle this input properly, an attacker may be able to inject malicious HTML or JavaScript that executes in another user's browser.
 
 Unlike traditional reflected XSS, DOM XSS can occur entirely within the browser without the malicious input necessarily being processed or reflected by the server.
 
-## 2. Understanding the DOM
+---
+
+## 🏗️ 2. Understanding the DOM
 
 DOM stands for **Document Object Model**.
 
@@ -21,13 +56,16 @@ document.getElementById("message").innerHTML = "Hello World";
 ```
 
 Here:
+
 - `document` represents the webpage.
 - `getElementById()` selects an HTML element.
 - `innerHTML` changes the HTML content inside that element.
 
 DOM manipulation is an essential part of modern web development. However, improper handling of untrusted data during DOM manipulation can introduce security vulnerabilities.
 
-## 3. Understanding Sources and Sinks
+---
+
+## 🔍 3. Understanding Sources and Sinks
 
 Sources and sinks are two fundamental concepts in DOM-based vulnerabilities.
 
@@ -78,7 +116,9 @@ Common examples:
 
 **Note:** Using a potentially dangerous sink does not automatically mean an application is vulnerable. The vulnerability depends on how attacker-controlled data reaches and is processed by that sink.
 
-## 4. How DOM XSS Works
+---
+
+## ⚙️ 4. How DOM XSS Works
 
 DOM XSS occurs when attacker-controlled data flows from a source to an unsafe sink.
 
@@ -101,10 +141,10 @@ The general flow looks like this:
          SINK
           |
           v
-   Unsafe Interpretation
+  Unsafe Interpretation
           |
           v
-   JavaScript Execution
+  JavaScript Execution
 ```
 
 Consider this vulnerable JavaScript:
@@ -124,7 +164,84 @@ Let's understand what happens:
 
 The main problem is the unsafe flow of attacker-controlled data from a source to a sink.
 
-## 5. How to Identify DOM XSS
+---
+
+## 🧪 5. Practical Labs
+
+Theory becomes more meaningful when you can reproduce vulnerabilities yourself.
+
+This section contains my completed DOM-Based XSS experiments from PortSwigger Web Security Academy.
+
+Each lab has its own directory containing the corresponding practical writeup, payloads, technical observations, exploitation methodology, and lessons learned.
+
+### Lab Progress
+
+| # | Lab | Status | Documentation |
+|---|---|---|---|
+| 01 | DOM XSS in `document.write` Sink Using `location.search` | 🟢 Solved | [View Lab 01](https://github.com/LEO-FRANCIS-A/XSS-Web-Security-Academy-/tree/main/DOM%20XSS/Lab%20-%2001) |
+| 02 | DOM XSS in `document.write` Sink Using Source `location.search` Inside a Select Element | 🟢 Solved | [View Lab 02](https://github.com/LEO-FRANCIS-A/XSS-Web-Security-Academy-/tree/main/DOM%20XSS/Lab%20-%2002%20) |
+| 03 | DOM XSS in `innerHTML` Sink Using Source `location.search` | 🟢 Solved | [View Lab 03](https://github.com/LEO-FRANCIS-A/XSS-Web-Security-Academy-/tree/main/DOM%20XSS/Lab%20-%2003) |
+| 04 | DOM XSS in jQuery Anchor `href` Attribute Sink Using `location.search` | 🟢 Solved | [View Lab 04](https://github.com/LEO-FRANCIS-A/XSS-Web-Security-Academy-/tree/main/DOM%20XSS/Lab%20-%2004) |
+| 05 | DOM XSS in jQuery Selector Sink Using `location.hash` | 🟢 Solved | [View Lab 05](https://github.com/LEO-FRANCIS-A/XSS-Web-Security-Academy-/tree/main/DOM%20XSS/Lab%20-%2005%20) |
+| 06 | DOM XSS in AngularJS Expression with Angle Brackets and Double Quotes HTML-Encoded | 🟢 Solved | [View Lab 06](https://github.com/LEO-FRANCIS-A/XSS-Web-Security-Academy-/tree/main/DOM%20XSS/Lab%20-%2006) |
+| 07 | Reflected DOM XSS | 🟢 Solved | [View Lab 07](https://github.com/LEO-FRANCIS-A/XSS-Web-Security-Academy-/tree/main/DOM%20XSS/Lab%20-%2007) |
+| 08 | Stored DOM XSS | 🟢 Solved | [View Lab 08](https://github.com/LEO-FRANCIS-A/XSS-Web-Security-Academy-/tree/main/DOM%20XSS/Lab%20-%2008%20) |
+
+### Concepts Explored Through These Labs
+
+The completed exercises cover several important DOM XSS concepts:
+
+<details>
+<summary>🔹 DOM Manipulation and HTML Sinks</summary>
+
+- `document.write()` sink.
+- `innerHTML` sink.
+- HTML injection through dynamically generated elements.
+- Browser interpretation of injected HTML.
+
+</details>
+
+<details>
+<summary>🔹 JavaScript Sources and URL Handling</summary>
+
+- `location.search`.
+- `location.hash`.
+- User-controlled URL parameters.
+- Fragment-based DOM manipulation.
+
+</details>
+
+<details>
+<summary>🔹 jQuery-Based DOM XSS</summary>
+
+- jQuery anchor `href` attribute sink.
+- jQuery selector sink.
+- Hash-change event handling.
+
+</details>
+
+<details>
+<summary>🔹 AngularJS Expression Injection</summary>
+
+- AngularJS expression evaluation.
+- Expression injection.
+- Constructor-based JavaScript execution.
+
+</details>
+
+<details>
+<summary>🔹 Reflected and Stored DOM XSS</summary>
+
+- Reflected DOM XSS.
+- Unsafe JavaScript evaluation.
+- Stored DOM XSS.
+- Flawed HTML escaping.
+
+</details>
+
+---
+
+## 🔬 6. How to Identify DOM XSS
 
 DOM XSS vulnerabilities can be investigated using browser Developer Tools and security testing tools such as Burp Suite.
 
@@ -164,7 +281,9 @@ It assists in tracking attacker-controlled input and analysing how it reaches po
 
 It is particularly useful when investigating complex JavaScript applications.
 
-## 6. How to Prevent DOM XSS
+---
+
+## 🛡️ 7. How to Prevent DOM XSS
 
 Developers can reduce DOM XSS vulnerabilities by following secure coding practices:
 
@@ -191,7 +310,22 @@ element.textContent = userInput;
 
 The `textContent` property treats the supplied value as text rather than interpreting it as HTML.
 
-## 7. Key Takeaways
+---
+
+## 🛠️ 8. Tools & Technologies
+
+| Tool / Technology | Purpose |
+|---|---|
+| Burp Suite | Web application security testing and HTTP traffic analysis. |
+| Burp Suite DOM Invader | Investigating DOM-based vulnerabilities and source-to-sink flows. |
+| Browser Developer Tools | Inspecting the DOM, JavaScript, and browser behavior. |
+| JavaScript | Understanding client-side execution and DOM manipulation. |
+| HTML | Analyzing injection contexts and browser parsing behavior. |
+| PortSwigger Web Security Academy | Practicing DOM XSS vulnerabilities in controlled lab environments. |
+
+---
+
+## 🎯 9. Key Takeaways
 
 - DOM stands for Document Object Model.
 - DOM XSS is a client-side vulnerability involving unsafe handling of attacker-controlled data.
@@ -201,13 +335,36 @@ The `textContent` property treats the supplied value as text rather than interpr
 - Understanding JavaScript, HTML contexts, sources, and sinks is essential for identifying DOM XSS.
 - Secure DOM manipulation helps prevent these vulnerabilities.
 
-## 8. References
+---
 
-- [PortSwigger - DOM-based vulnerabilities](https://portswigger.net/web-security/dom-based)
-- [PortSwigger - DOM-based XSS](https://portswigger.net/web-security/cross-site-scripting/dom-based)
-- [PortSwigger - DOM Invader Documentation](https://portswigger.net/burp/documentation/desktop/tools/dom-invader)
-- [MDN - Document Object Model](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model)
+## 📚 10. References
+
+- [PortSwigger — DOM-Based Vulnerabilities](https://portswigger.net/web-security/dom-based)
+- [PortSwigger — DOM-Based XSS](https://portswigger.net/web-security/cross-site-scripting/dom-based)
+- [PortSwigger — DOM Invader Documentation](https://portswigger.net/burp/documentation/desktop/tools/dom-invader)
+- [MDN — Document Object Model](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model)
 
 ---
 
-**Disclaimer:** This documentation is intended for educational purposes and cybersecurity learning.
+<div align="center">
+
+## 💻 Learn. Experiment. Understand. Secure.
+
+**8 DOM XSS Labs Completed**
+
+Thanks for exploring this section of my cybersecurity learning journey!
+
+![Cybersecurity](https://img.shields.io/badge/Made%20For-Cybersecurity%20Learning-blue?style=flat-square)
+![Web Security](https://img.shields.io/badge/Domain-Web%20Application%20Security-green?style=flat-square)
+
+</div>
+
+---
+
+### ⚠️ Disclaimer
+
+This documentation is intended for educational purposes and cybersecurity learning.
+
+All practical exploitation activities are performed within PortSwigger Web Security Academy's intentionally vulnerable lab environments.
+
+Never test these techniques against systems without explicit authorization.
