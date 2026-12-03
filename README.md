@@ -162,6 +162,32 @@ The repository will serve as a collection of both practical experimentation and 
 
 ---
 
+## 📝 Handwritten Notes
+
+Alongside the digital lab documentation, this repository also includes my handwritten PDF notes, documenting my understanding, explanations, and practical observations from solving the labs.
+
+### Reflected XSS
+
+- [Lab 07 – Reflected XSS in canonical link tag](https://github.com/LEO-FRANCIS-A/XSS-Web-Security-Academy-/tree/main/Reflected%20XSS/Lab%20-%2007)
+- [Lab 08 – Reflected XSS into a JavaScript String with Single Quote and Backslash Escaped](https://github.com/LEO-FRANCIS-A/XSS-Web-Security-Academy-/tree/main/Reflected%20XSS/Lab%20-%2008)
+- [Lab 09 – Reflected XSS into a JavaScript String with Angle Brackets HTML-Encoded](https://github.com/LEO-FRANCIS-A/XSS-Web-Security-Academy-/tree/main/Reflected%20XSS/Lab%20-%2009)
+- [Lab 10 – Reflected XSS into a JavaScript String with Angle Brackets and Double Quotes HTML-Encoded and Single Quotes Escaped](https://github.com/LEO-FRANCIS-A/XSS-Web-Security-Academy-/tree/main/Reflected%20XSS/Lab%20-%2010)
+- [Lab 11 – Reflected XSS in a JavaScript URL with Some Characters Blocked](https://github.com/LEO-FRANCIS-A/XSS-Web-Security-Academy-/tree/main/Reflected%20XSS/Lab%20-%2011)
+- [Lab 12 – Reflected XSS into a Template Literal with Angle Brackets, Single, Double Quotes, Backslash and Backticks Unicode-Escaped](https://github.com/LEO-FRANCIS-A/XSS-Web-Security-Academy-/tree/main/Reflected%20XSS/Lab%20-%2012)
+- [Lab 13 – Reflected XSS with AngularJS Sandbox Escape Without Strings](https://github.com/LEO-FRANCIS-A/XSS-Web-Security-Academy-/tree/main/Reflected%20XSS/Lab%20-%2013)
+- [Lab 14 – Reflected XSS with AngularJS Sandbox Escape and CSP](https://github.com/LEO-FRANCIS-A/XSS-Web-Security-Academy-/tree/main/Reflected%20XSS/Lab%20-%2014)
+- [Lab 15 – Reflected XSS Protected by Very Strict CSP, with Dangling Markup Attack](https://github.com/LEO-FRANCIS-A/XSS-Web-Security-Academy-/tree/main/Reflected%20XSS/Lab%20-%2015)
+- [Lab 16 – Reflected XSS Protected by CSP, with CSP Bypass](https://github.com/LEO-FRANCIS-A/XSS-Web-Security-Academy-/tree/main/Reflected%20XSS/Lab%20-%2016)
+
+### Stored XSS
+
+- [Lab 03 – Stored XSS into onclick Event Handler with Angle Brackets and Double Quotes HTML-Encoded and Single Quotes and Backslash Escaped](https://github.com/LEO-FRANCIS-A/XSS-Web-Security-Academy-/tree/main/Stored%20XSS/Lab%20-%2003)
+- [Lab 04 – Exploiting Cross-Site Scripting to Steal Cookies](https://github.com/LEO-FRANCIS-A/XSS-Web-Security-Academy-/tree/main/Stored%20XSS/Lab%20-%2004)
+- [Lab 05 – Exploiting Cross-Site Scripting to Capture Passwords](https://github.com/LEO-FRANCIS-A/XSS-Web-Security-Academy-/tree/main/Stored%20XSS/Lab%20-%2005)
+- [Lab 06 – Exploiting XSS to Bypass CSRF Defenses](https://github.com/LEO-FRANCIS-A/XSS-Web-Security-Academy-/tree/main/Stored%20XSS/Lab%20-%2006)
+
+---
+
 ## 🛠️ Tools & Technologies
 
 | Tool / Technology | Purpose |
