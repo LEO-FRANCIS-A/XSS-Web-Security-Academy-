@@ -115,6 +115,29 @@ This section explores persistent injection points, unsafe HTML attributes, event
 
 ---
 
+### 04. XSS Prevention & Defense
+
+**Defensive Security Guide**
+
+Understanding how XSS vulnerabilities are exploited is only one part of web application security. Preventing these vulnerabilities is equally important.
+
+This section focuses on defensive techniques, secure coding practices, and security mechanisms used to prevent and mitigate Cross-Site Scripting vulnerabilities.
+
+**Topics explored:**
+- Output encoding and context-aware escaping.
+- Input validation and whitelisting.
+- Safe HTML handling and sanitization.
+- Template engine escaping.
+- XSS prevention in PHP.
+- Client-side JavaScript encoding.
+- jQuery security considerations.
+- Content Security Policy (CSP).
+- Security testing using Burp Suite.
+
+[![Explore XSS Prevention](https://img.shields.io/badge/EXPLORE-XSS%20PREVENTION-red?style=for-the-badge)](https://github.com/LEO-FRANCIS-A/XSS-Web-Security-Academy-/tree/main/Preventing%20XSS)
+
+---
+
 ## 📊 Learning Progress
 
 A snapshot of my completed practical work:
